@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<head>
+<title>PROYECTO LEVANTATE CHILE 2026</title>
+<meta charset="UTF-8"/>
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+ <header>
+    <h1>PROYECTO LEVANTATE CHILE</h1>
+     <nav>
+         <ul>
+             <li><a href="index.html" class="nav-link">Inicio</a></li>
+             <li><a href="#formulario" class="nav-link">Unirse</a></li>
+             <li><a href="#933520407" class="nav-link">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+<main>
+    <section class="hero">
+        <h4>Nuestro país es víctima de desastres naturales... ¿Crees que la ayuda llega a todos?</h4>
+
+        <!--Evento click -->
+        <button type="button" id="btnDonar" class="btn btn-rojo" aria-expanded="false" aria-controls="infoDonacion"/>
+        DONAR AHORA !!!
+        </button>
+        <div id="infoDonacion" class="oculto mensaje-donación" role="region" aria-live="polite">
+            📍 Acércate a nuestros centros de acopio o usa la cuenta 12.345.678-9.
+        </div>
+    </section>
+
+    <hr>
+
+    <section class="ubicaciones">
+        <h2>¿DONDE PUEDES DEJAR TUS DONACIONES?</h2>
+        <picture>
+        <source srcset="IMG/mapa-chile.webp" type="image/webp"> 
+        <img id="mapaChile" 
+        tabindex="0"
+        alt="Mapa que muestra los puntos de acopio desde santiago hasta coquimbo" 
+        src="IMG/mapa-chile.jpg" 
+        width="600" 
+        height="400"
+        loading="lazy"
+        aria-describedby="txtMapa">
+       <p id="txtMapa" style="text-align: center; font-style: italic;">Explora el mapa para más detalle.</p>
+        </picture>
+    </section>
+
+    <section id="formulario" class="formulario">
+        <header>
+            <h2 id="titulo-form">¿Quieres formar parte de este proyecto?</h2>
+            <h4>Envíanos tus datos y sé parte de nuestra comunidad</h4>
+        </header>
+        <form id="formRegistro" aria-labelledby="titulo-form">
+            <label for="rango">NIVEL DE COMPROMISO (1-7):</label>
+            <input type="range" id="rango" min="1" max="7" value="4" aria-valuemin="1" aria-valuemax="7"
+             aria-valuenow="4" aria-valuetext="4 de 7">
+            <span id="valorRango" aria-hidden="true">4</span>
+
+            <label for="nombre">NOMBRE COMPLETO:</label>
+            <input type="text" id="nombre" placeholder="Tu nombre completo" required aria-required="true">
+        
+            <label for="email">CORREO ELECTRÓNICO:</label>
+            <input type="email" id="email" placeholder="tu@correo.cl" required aria-required="true">
+
+            <label for="identidad">¿COMO PREFIERES QUE NOS DIRIJAMOS A TI?</label>
+            <select id="identidad" required aria-required="true">
+                <option value="">Selecciona una opción</option>
+                <option value="amigo">Amigo/a/e</option>
+                <option value="voluntario">Voluntario/a/e</option>
+                <option value="otro">Otro (especificar)</option>
+            </select>
+            <input type="text" id="otroGenero" placeholder="Especificar..." style="display:none;">
+
+            <button type="submit" class="btn btn-verde">Enviar Solicitud</button>    
+            <button type="reset" id="btnBorrar" class="btn btn-gris">Limpiar Datos</button>
+            <!-- Tarea 5: Feedback visual -->
+            <div id="feedbackForm" role="alert" aria-live="polite" 15px; font-weight: bold;></div>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 Proyecto ABPro - Levántate Chile</p>
+</footer>
+<script src="js/script.js" defer></script>
+</body>
+</html>
